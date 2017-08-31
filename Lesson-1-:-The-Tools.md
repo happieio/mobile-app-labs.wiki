@@ -1,0 +1,8 @@
+- IDE
+- terminal
+    - git
+    - npm
+    - ionic
+- Ionic Framework
+- TypeScript
+- 
