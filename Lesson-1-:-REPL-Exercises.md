@@ -1,3 +1,10 @@
+# Fundamental Principles
+
+- think very precisely about how you solve a problem
+- break the problem down into steps for the a computer to execute
+- test your work as early and as thoroughly as possible
+- express your thoughts as code
+
 # REPL - Read Evaluate Print Loop
 - a scratch pad for programming
 
@@ -47,7 +54,13 @@
                        }
 
 # Exercises
-
+1. Write a program that prints ‘Hello World’ to the screen.
+2. Write a program that asks the user for their name and greets them with their name.
+    1. Modify the previous program such that only the users Alice and Bob are greeted with their names.
+3. Write a program that asks the user for a number n and prints the sum of the numbers 1 to n
+    1. Modify the previous program such that only multiples of three or five are considered in the sum, e.g. 3, 5, 6, 9, 10, 12, 15 for n=17
+4. Write a program that prints a multiplication table for numbers up to 12.
+5. Write a guessing game where the user has to guess a secret number. After every guess the program tells the user whether their number was too large or too small. At the end the number of tries needed should be printed. It counts only as one try if they input the same number multiple times consecutively.
 
 # Challenge - Simon Says v.0.0.1
 
@@ -62,4 +75,3 @@
 
 # Additional Study
 https://www.khanacademy.org/computing/computer-programming/programming
-
