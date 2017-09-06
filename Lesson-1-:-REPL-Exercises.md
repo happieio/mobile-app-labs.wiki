@@ -46,7 +46,10 @@
                                        }) 
                        }
 
-# Simon Says v.0.0.1
+# Exercises
+
+
+# Challenge - Simon Says v.0.0.1
 
 - store 3 levels of Simon Says in an array
 - Simon will ask us to repeat 4 letters in a particular sequence
