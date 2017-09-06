@@ -1,6 +1,5 @@
 # Introduce The Topic
 - We are going to make lots of apps
-- Infinitely Applicable To What You Do
 - Programming = endurance through failure that result in success
 - Our Environment
     - Deployment Platforms: iOS/Android
