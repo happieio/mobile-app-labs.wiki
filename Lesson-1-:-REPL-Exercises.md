@@ -49,7 +49,7 @@
     var buildForest = (treeCount) => { 
                           var treePlaceHolders = _.range(1,treeCount);
                           return _.map(treePlaceHolders, (placeHolder) => { 
-                                          return buildTree(v*6, v*40)
+                                          return buildTree(placeHolder*6, placeHolder*40)
                                        }) 
                        }
 
